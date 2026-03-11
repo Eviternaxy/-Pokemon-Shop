@@ -1,0 +1,81 @@
+
+.nav
+{
+  display: flex;              
+  justify-content: center;     
+  align-items: center;         
+    
+  padding: 15px;
+}
+
+
+.nav a {
+  color: #ffffff;              
+  text-decoration: none;       
+  margin: 0 20px;              
+  font-weight: bold;
+  transition: color 0.3s ease; 
+}
+
+.nav a:hover {
+  color: #ffcc00;             
+}
+
+body
+{
+    background: lightgreen;
+}
+
+#logo
+{
+    width: 100px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    outline: 4px solid green;
+    
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(5, auto);
+  justify-content: center;
+  gap: 40px;
+  margin: 20px 0;
+}
+
+.card-grid img {
+  width: 180px;
+  height: auto;
+  border: 3px solid #FFCB05;
+  border-radius: 8px;
+}
+
+.main iframe {
+  width: 100%;
+  height: calc(100vh - 150px); /* subtract navbar + footer height */
+  border: none;
+  display: block;
+}
+
+.nav a.active
+{
+    color: yellow;
+    border-bottom: 2px solid yellow;
+}
+
+.main iframe
+{
+  width: 100%;
+  height: calc(100vh - 160px);
+  border: none;
+  display: block;
+}
+
+body
+{
+  background-image: url(img/jessica-larkin-2022-09-15-15-43.jpg);
+  background-size: cover;
+  background-position: center 50px;
+  background-repeat: no-repeat;
+}

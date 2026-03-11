@@ -1,0 +1,26 @@
+ .section {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      max-width: 800px;
+      margin: 40px auto;
+      font-family: Arial, sans-serif;
+    }
+    .story {
+      width: 60%;
+    }
+    .profile {
+      text-align: center;
+      width: 35%;
+    }
+    .profile img {
+      width: 200px; /* adjust size */
+      border-radius: 6px; /* optional */
+      height: 500%;
+    }
+    .profile p {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+  
